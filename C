@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+    int idade;
+    float altura, soma, peso;
+
+    printf("DIGITE O PESO:  ");
+    scanf("%f", &peso);
+
+    printf("DIGITE A ALTURA:  ");
+    scanf("%f", &altura);
+
+    printf("DIGITE A IDADE:  ");
+    scanf("%d", &idade);
+
+    soma = peso / (altura * altura);
+
+    printf("O SEU IMC É: %2.2f  ", soma);
+
+    return 0;
+}
